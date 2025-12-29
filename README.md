@@ -27,20 +27,21 @@ This project displays multiple job openings from **MAANG / Big Tech companies** 
 
 ## 📂 Project Structure
 
-src/
 
-|── assets/
-        ├──Cards-job.PNJ
-
-├── Component/
-        ├── Card.jsx
+ ├── src/
+      
+    ├── assets/
+         └── cards-job.png
+    │
+    ├── Component/
     
-├── App.jsx
+    │   └── Card.jsx
+    │
+    ├── App.jsx
 
-├── index.css
+    ├── main.jsx
 
-└── main.jsx
-
+    └── index.css
 
 
 ---
