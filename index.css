@@ -1,0 +1,181 @@
+.parent {
+  padding: 55px;
+  background: linear-gradient(360deg, #e6cdb6, #c86b3c);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 55px;
+
+}
+
+/* Card */
+.card {
+  height: 330px;
+  width: 300px;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  font-family:sans-serif ;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Top */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 5px solid #d5d0d0;
+}
+
+.top button {
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-radius: 5px;
+  padding: 6px 12px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* Center */
+.center {
+  margin-top: 40px;
+}
+
+.center h3 {
+  font-size: 18px;
+  margin: 0;
+  color: #363434;
+}
+
+.center h3 span {
+  font-size: 12px;
+  color: #888;
+  margin-left: 6px;
+}
+
+.center h2 {
+  font-size: 30px;
+  margin: 8px 0 1px;
+  font-weight: bold;
+
+}
+
+.center h4 {
+  display: inline-block;
+  background: #e9dcdc;
+  padding: 9px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin-top: 20px;
+  margin-right:8px;
+  color: #060606;
+  margin-bottom: 80px;
+  
+
+}
+
+/* Bottom section (inside divider area) */
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #d3cfcf;
+  padding: 0px 0px;
+
+}
+
+
+/* Apply button */
+.apply {
+    margin-top: 10px;
+  margin-bottom: 20px;
+  background: #040404;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: 600px;
+}
+.price {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;          
+}
+
+.amount {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.location {
+  font-size: 12px;
+  color: gray;
+  line-height: 1.1;
+}
+
+/* Mobile phones (max 480px) */
+@media (max-width: 480px) {
+  .parent {
+    padding: 20px;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .card {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .center h2 {
+    font-size: 22px;
+  }
+
+  .center h4 {
+    margin-bottom: 40px;
+  }
+
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .apply {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Tablets (481px – 768px) */
+@media (max-width: 768px) {
+  .parent {
+    justify-content: center;
+  }
+
+  .card {
+    width: 280px;
+  }
+
+  .center h2 {
+    font-size: 24px;
+  }
+}
+
+/* Small laptops / MacBook (769px – 1200px) */
+@media (max-width: 1200px) {
+  .parent {
+    justify-content: center;
+  }
+}
